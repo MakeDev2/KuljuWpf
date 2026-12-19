@@ -1,0 +1,32 @@
+﻿<Window x:Class="KuljuWpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:KuljuWpf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel Margin="20">
+
+        <TextBlock Text="Työn nimi:" />
+        <TextBox x:Name="TyonNimikentta" />
+
+        <TextBlock Text="Rekisteritunnus:" />
+        <TextBox x:Name="RekisteriKentta" />
+
+        <TextBlock Text="Kuljettaja:" />
+        <TextBox x:Name="KuljettajaKentta" />
+        
+        <TextBlock Text="Arvioitu aika (min):" />
+        <TextBox x:Name="ArvioituAikaKentta" />
+
+        <TextBlock Text="Toteutunut aika (min):" />
+        <TextBox x:Name="ToteutunutAikaKentta" />
+
+        <Button Content="laske" Click="LaskeNappi_Click" />
+        <TextBlock x:Name="TulosTeksti" />
+
+        <ListBox x:Name="Tyolista" Height="150" />
+        
+    </StackPanel>
+</Window>
