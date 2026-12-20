@@ -17,9 +17,11 @@ namespace KuljuWpf
     /// </summary>
     public partial class Window1 : Window
     {
+        private ValmisTyo muokattavaTyo;
         public Window1(ValmisTyo tyo)
         {
             InitializeComponent();
+            muokattavaTyo = tyo;
             TyoKentta2.Text = tyo.TyonNimi;
             Rekisterikentta2.Text = tyo.RekisteriNro;
             Kuljettajakentta2.Text = tyo.Kuljettaja;
@@ -43,6 +45,54 @@ namespace KuljuWpf
             PolttoaineenKuluKentta2.IsReadOnly = false;
             PolttoaineHintaKentta2.IsReadOnly = false;
             MuutKulutKentta2.IsReadOnly = false;
+        }
+
+        private void TallennaNappi_Click(object sender, RoutedEventArgs e)
+        {
+            muokattavaTyo.TyonNimi = TyoKentta2.Text;
+            muokattavaTyo.RekisteriNro = Rekisterikentta2.Text;
+            muokattavaTyo.Kuljettaja = Kuljettajakentta2.Text;
+            if(int.TryParse(ArvioituAikaKentta2.Text, out int uusiArvioitu))
+            {
+                muokattavaTyo.Arvioitu = uusiArvioitu;
+            }
+            if(int.TryParse(ToteutunutAikaKentta2.Text, out int uusiToteutunut))
+            {
+                muokattavaTyo.Toteutunut = uusiToteutunut;
+            }
+            if(decimal.TryParse(AjetutKilometritKentta2.Text, out decimal uudetKilometrit))
+            {
+                muokattavaTyo.Kilometrit = uudetKilometrit; 
+            }
+            else
+            {
+                muokattavaTyo.Kilometrit = null;
+            }
+            if(decimal.TryParse(PolttoaineenKuluKentta2.Text, out decimal uusiPolttoaine))
+            {
+                muokattavaTyo.Polttoaine = uusiPolttoaine;
+            }
+            else
+            {
+                muokattavaTyo.Polttoaine = null;
+            }
+            if(decimal.TryParse(PolttoaineHintaKentta2.Text, out decimal uusiPolttoainehinta))
+            {
+                muokattavaTyo.Polttoainehinta = uusiPolttoainehinta;
+            }
+            else
+            {
+                muokattavaTyo.Polttoainehinta = null;
+            }
+            if (decimal.TryParse(MuutKulutKentta2.Text, out decimal uusiMuutKulut))
+            {
+                muokattavaTyo.MuutKulut = uusiMuutKulut;
+            }
+            else
+            {
+                muokattavaTyo.MuutKulut = null;
+            }
+
         }
     }
 }
