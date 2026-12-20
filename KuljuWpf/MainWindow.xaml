@@ -23,10 +23,27 @@
         <TextBlock Text="Toteutunut aika (min):" />
         <TextBox x:Name="ToteutunutAikaKentta" />
 
+        <TextBlock Text="Ajetut kilometrit:" />
+        <TextBox x:Name="AjetutKilometritKentta" />
+
+        <TextBlock Text="Polttoaineen kulutus(L):" />
+        <TextBox x:Name="PolttoaineenKuluKentta" />
+
+        <TextBlock Text="Polttoaineen hinta:" />
+        <TextBox x:Name="PolttoaineHintaKentta" />
+
+        <TextBlock Text="Muut kulut:" />
+        <TextBox x:Name="MuutKulutKentta" />
+        
+      
+
+
+
         <Button Content="laske" Click="LaskeNappi_Click" />
         <TextBlock x:Name="TulosTeksti" />
 
-        <ListBox x:Name="Tyolista" Height="150" />
+        <ListBox x:Name="Tyolista" Height="150" 
+                 MouseDoubleClick="Tyolista_MouseDoubleClick"/>
         
     </StackPanel>
 </Window>

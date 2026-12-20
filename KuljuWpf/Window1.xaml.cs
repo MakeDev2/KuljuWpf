@@ -1,0 +1,48 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Shapes;
+
+namespace KuljuWpf
+{
+    /// <summary>
+    /// Interaction logic for Window1.xaml
+    /// </summary>
+    public partial class Window1 : Window
+    {
+        public Window1(ValmisTyo tyo)
+        {
+            InitializeComponent();
+            TyoKentta2.Text = tyo.TyonNimi;
+            Rekisterikentta2.Text = tyo.RekisteriNro;
+            Kuljettajakentta2.Text = tyo.Kuljettaja;
+            ArvioituAikaKentta2.Text = $"{tyo.Arvioitu}";
+            ToteutunutAikaKentta2.Text = $"{tyo.Toteutunut}";
+            AjetutKilometritKentta2.Text = $"{tyo.Kilometrit}";
+            PolttoaineenKuluKentta2.Text = $"{tyo.Polttoaine}";
+            PolttoaineHintaKentta2.Text = $"{tyo.Polttoainehinta}";
+            MuutKulutKentta2.Text = $"{tyo.MuutKulut}";
+
+        }
+
+        private void MuokkaaNappi_Click(object sender, RoutedEventArgs e)
+        {
+            TyoKentta2.IsReadOnly = false;
+            Rekisterikentta2.IsReadOnly = false;
+            Kuljettajakentta2.IsReadOnly = false;
+            ArvioituAikaKentta2.IsReadOnly = false;
+            ToteutunutAikaKentta2.IsReadOnly = false;
+            AjetutKilometritKentta2.IsReadOnly = false;
+            PolttoaineenKuluKentta2.IsReadOnly = false;
+            PolttoaineHintaKentta2.IsReadOnly = false;
+            MuutKulutKentta2.IsReadOnly = false;
+        }
+    }
+}

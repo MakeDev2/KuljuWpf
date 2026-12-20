@@ -1,0 +1,56 @@
+﻿<Window x:Class="KuljuWpf.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:KuljuWpf"
+        mc:Ignorable="d"
+        Title="Window1" Height="450" Width="800">
+   
+    <StackPanel Margin="20">
+        <TextBlock Text="Työn nimi:" />
+        <TextBox x:Name="TyoKentta2" IsReadOnly="True" />
+
+        <TextBlock Text="Rekisterinro:" />
+        <TextBox x:Name="Rekisterikentta2" IsReadOnly="True" />
+
+        <TextBlock Text="Kuljettaja:" />
+        <TextBox x:Name="Kuljettajakentta2" IsReadOnly="True" />
+
+        <TextBlock Text="Arvioitu aika (min):" />
+        <TextBox x:Name="ArvioituAikaKentta2" IsReadOnly="True" />
+
+        <TextBlock Text="Toteutuneet aika (min):" />
+        <TextBox x:Name="ToteutunutAikaKentta2" IsReadOnly="True"/>
+
+        <TextBlock Text="Ajetut kilometrit:" />
+        <TextBox x:Name="AjetutKilometritKentta2" IsReadOnly="True" />
+
+        <TextBlock Text="Polttoaineen kulutus(L)" />
+        <TextBox x:Name="PolttoaineenKuluKentta2" IsReadOnly="True"/>
+
+        <TextBlock Text="Polttoaineen hinta:" />
+        <TextBox x:Name="PolttoaineHintaKentta2" IsReadOnly="True"/>
+
+        <TextBlock Text="Muut kulut:" />
+        <TextBox x:Name="MuutKulutKentta2" IsReadOnly="True" />
+
+        <Button Content="Muokkaa" Click="MuokkaaNappi_Click" />
+        
+
+
+
+
+
+
+
+
+
+
+    </StackPanel>
+    
+    
+        
+    
+    
+</Window>

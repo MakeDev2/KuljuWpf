@@ -16,7 +16,8 @@ namespace KuljuWpf
     /// Interaction logic for MainWindow.xaml
     /// </summary>
     public partial class MainWindow : Window
-    { private List<ValmisTyo> tyot = new List<ValmisTyo>();
+    {
+        private List<ValmisTyo> tyot = new List<ValmisTyo>();
         public MainWindow()
         {
             InitializeComponent();
@@ -62,15 +63,13 @@ namespace KuljuWpf
             }
         }
 
-        public class ValmisTyo
+        private void Tyolista_MouseDoubleClick(object sender, MouseButtonEventArgs e)
         {
-            public string TyonNimi { get; set; } = "";
-            public string RekisteriNro { get; set; } = "";
-            public string Kuljettaja { get; set; } = "";
-            public int Arvioitu { get; set; }
-            public int Toteutunut { get; set; } 
-        }
-
-        
+            int valinta = Tyolista.SelectedIndex;
+            ValmisTyo ValittuTyo = tyot[valinta];
+            new Window1(ValittuTyo).Show();
         }
     }
+}
+
+
