@@ -34,6 +34,39 @@ namespace KuljuWpf
                 uusiTyo.Kuljettaja = KuljettajaKentta.Text;
                 uusiTyo.Arvioitu = arvioitu;
                 uusiTyo.Toteutunut = toteutunut;
+                if(decimal.TryParse(AjetutKilometritKentta.Text, out decimal km))
+                {
+                    uusiTyo.Kilometrit = km;
+                }
+                else
+                {
+                    uusiTyo.Kilometrit = null;
+                }
+                if(decimal.TryParse(PolttoaineenKuluKentta.Text, out decimal Polttokulu))
+                {
+                    uusiTyo.Polttoaine = Polttokulu;
+                }
+                else
+                {
+                    uusiTyo.Polttoaine = null;
+                }
+                if (decimal.TryParse(PolttoaineHintaKentta.Text, out decimal Polttohinta))
+                {
+                    uusiTyo.Polttoainehinta = Polttohinta;
+                }
+                else
+                {
+                    uusiTyo.Polttoainehinta = null;
+                }
+                if (decimal.TryParse(MuutKulutKentta.Text, out decimal Muutkulut))
+                {
+                    uusiTyo.MuutKulut = Muutkulut;
+                }
+                else
+                {
+                    uusiTyo.MuutKulut = null;
+                }
+                uusiTyo.Muistiinpanot = MuistiinpanotKentta.Text;
                 tyot.Add(uusiTyo);
                 Tyolista.Items.Add(uusiTyo.TyonNimi);
 

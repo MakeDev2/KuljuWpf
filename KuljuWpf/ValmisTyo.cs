@@ -16,6 +16,8 @@ namespace KuljuWpf
         public decimal? Polttoainehinta { get; set; }
         public decimal? MuutKulut { get; set; }
 
+        public string? Muistiinpanot { get; set; } = "";
+
 
     }
 }

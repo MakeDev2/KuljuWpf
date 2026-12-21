@@ -31,6 +31,7 @@ namespace KuljuWpf
             PolttoaineenKuluKentta2.Text = $"{tyo.Polttoaine}";
             PolttoaineHintaKentta2.Text = $"{tyo.Polttoainehinta}";
             MuutKulutKentta2.Text = $"{tyo.MuutKulut}";
+            MuistiinpanotKentta2.Text = $"{tyo.Muistiinpanot}";
 
         }
 

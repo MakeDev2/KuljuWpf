@@ -32,10 +32,13 @@
         <TextBlock Text="Polttoaineen hinta:" />
         <TextBox x:Name="PolttoaineHintaKentta" />
 
-        <TextBlock Text="Muut kulut:" />
+        <TextBlock Text="Muut kulut(€):" />
         <TextBox x:Name="MuutKulutKentta" />
-        
-      
+
+        <TextBlock Text="Muistiinpanot:" />
+        <TextBox x:Name="MuistiinpanotKentta" Height="100" TextWrapping="Wrap" AcceptsReturn="True" />
+
+
 
 
 

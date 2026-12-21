@@ -32,8 +32,11 @@
         <TextBlock Text="Polttoaineen hinta:" />
         <TextBox x:Name="PolttoaineHintaKentta2" IsReadOnly="True"/>
 
-        <TextBlock Text="Muut kulut:" />
+        <TextBlock Text="Muut kulut(€):" />
         <TextBox x:Name="MuutKulutKentta2" IsReadOnly="True" />
+
+        <TextBlock Text="Muistiinpanot:" />
+        <TextBox x:Name="MuistiinpanotKentta2" Height="100" TextWrapping="Wrap" AcceptsReturn="True" />
 
         <Button Content="Muokkaa" Click="MuokkaaNappi_Click" Margin="0,40,0,0" />
 
