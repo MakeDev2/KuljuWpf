@@ -9,7 +9,7 @@ namespace KuljuWpf
         public string TyonNimi { get; set; } = "";
         public string RekisteriNro { get; set; } = "";
         public string Kuljettaja { get; set; } = "";
-        public int Arvioitu { get; set; }
+        public int? Arvioitu { get; set; }
         public int? Toteutunut { get; set; }
         public decimal? Kilometrit { get; set; }
         public decimal? Polttoaine { get; set; }
@@ -17,6 +17,7 @@ namespace KuljuWpf
         public decimal? MuutKulut { get; set; }
 
         public string? Muistiinpanot { get; set; } = "";
+        public DateTime Paivamaara { get; set; } = DateTime.Today;
 
 
     }

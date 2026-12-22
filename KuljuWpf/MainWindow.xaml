@@ -8,6 +8,8 @@
         Title="MainWindow" Height="450" Width="800">
     <StackPanel Margin="20">
 
+        <TextBlock Text="Päivämäärä:" />
+        <DatePicker x:Name="PaivamaaraKentta" />
         <TextBlock Text="Työn nimi:" />
         <TextBox x:Name="TyonNimikentta" />
 
@@ -42,7 +44,7 @@
 
 
 
-        <Button Content="laske" Click="LaskeNappi_Click" />
+        <Button Content="Listaa" Click="LaskeNappi_Click" />
         <TextBlock x:Name="TulosTeksti" />
 
         <ListBox x:Name="Tyolista" Height="150" 
