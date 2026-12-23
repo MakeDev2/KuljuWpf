@@ -6,49 +6,70 @@
         xmlns:local="clr-namespace:KuljuWpf"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <StackPanel Margin="20">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="16*" />
+        </Grid.ColumnDefinitions>
 
-        <TextBlock Text="Päivämäärä:" />
-        <DatePicker x:Name="PaivamaaraKentta" />
-        <TextBlock Text="Työn nimi:" />
-        <TextBox x:Name="TyonNimikentta" />
-
-        <TextBlock Text="Rekisteritunnus:" />
-        <TextBox x:Name="RekisteriKentta" />
-
-        <TextBlock Text="Kuljettaja:" />
-        <TextBox x:Name="KuljettajaKentta" />
-        
-        <TextBlock Text="Arvioitu aika (min):" />
-        <TextBox x:Name="ArvioituAikaKentta" />
-
-        <TextBlock Text="Toteutunut aika (min):" />
-        <TextBox x:Name="ToteutunutAikaKentta" />
-
-        <TextBlock Text="Ajetut kilometrit:" />
-        <TextBox x:Name="AjetutKilometritKentta" />
-
-        <TextBlock Text="Polttoaineen kulutus(L):" />
-        <TextBox x:Name="PolttoaineenKuluKentta" />
-
-        <TextBlock Text="Polttoaineen hinta:" />
-        <TextBox x:Name="PolttoaineHintaKentta" />
-
-        <TextBlock Text="Muut kulut(€):" />
-        <TextBox x:Name="MuutKulutKentta" />
-
-        <TextBlock Text="Muistiinpanot:" />
-        <TextBox x:Name="MuistiinpanotKentta" Height="100" TextWrapping="Wrap" AcceptsReturn="True" />
+        <StackPanel Margin="10" Grid.Column="0">
+            <Button Content="Työt" Click="Tyonakyma_Click" />
+            <Button Content="Kalenteri" Click="Kalenteri_Click" />
+        </StackPanel>
 
 
 
+        <StackPanel Margin="20" Grid.Column="1" x:Name="Tyopaneeli">
+
+            <TextBlock Text="Päivämäärä:" />
+            <DatePicker x:Name="PaivamaaraKentta" />
+            <TextBlock Text="Työn nimi:" />
+            <TextBox x:Name="TyonNimikentta" />
+
+            <TextBlock Text="Rekisteritunnus:" />
+            <TextBox x:Name="RekisteriKentta" />
+
+            <TextBlock Text="Kuljettaja:" />
+            <TextBox x:Name="KuljettajaKentta" />
+
+            <TextBlock Text="Arvioitu aika (min):" />
+            <TextBox x:Name="ArvioituAikaKentta" />
+
+            <TextBlock Text="Toteutunut aika (min):" />
+            <TextBox x:Name="ToteutunutAikaKentta" />
+
+            <TextBlock Text="Ajetut kilometrit:" />
+            <TextBox x:Name="AjetutKilometritKentta" />
+
+            <TextBlock Text="Polttoaineen kulutus(L):" />
+            <TextBox x:Name="PolttoaineenKuluKentta" />
+
+            <TextBlock Text="Polttoaineen hinta:" />
+            <TextBox x:Name="PolttoaineHintaKentta" />
+
+            <TextBlock Text="Muut kulut(€):" />
+            <TextBox x:Name="MuutKulutKentta" />
+
+            <TextBlock Text="Muistiinpanot:" />
+            <TextBox x:Name="MuistiinpanotKentta" Height="100" TextWrapping="Wrap" AcceptsReturn="True" />
 
 
-        <Button Content="Listaa" Click="LaskeNappi_Click" />
-        <TextBlock x:Name="TulosTeksti" />
 
-        <ListBox x:Name="Tyolista" Height="150" 
+
+
+            <Button Content="Listaa" Click="LaskeNappi_Click" />
+            <TextBlock x:Name="TulosTeksti" />
+
+            <ListBox x:Name="Tyolista" Height="150" 
                  MouseDoubleClick="Tyolista_MouseDoubleClick"/>
+
+        </StackPanel>
+
+        <StackPanel Grid.Column="1" Visibility="Hidden" x:Name="Kalenteripaneeli">
+                
         
-    </StackPanel>
+        </StackPanel>
+                    
+        </Grid>
 </Window>
+    

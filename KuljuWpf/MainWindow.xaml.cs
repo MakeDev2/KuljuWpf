@@ -56,6 +56,18 @@ namespace KuljuWpf
             ValmisTyo ValittuTyo = tyot[valinta];
             new Window1(ValittuTyo).Show();
         }
+
+        private void Tyonakyma_Click(object sender, RoutedEventArgs e)
+        {
+            Tyopaneeli.Visibility = Visibility.Visible;
+            Kalenteripaneeli.Visibility = Visibility.Hidden;
+        }
+
+        private void Kalenteri_Click(object sender, RoutedEventArgs e)
+        {
+            Kalenteripaneeli.Visibility = Visibility.Visible;
+            Tyopaneeli.Visibility = Visibility.Hidden;
+        }
     }
 }
 
