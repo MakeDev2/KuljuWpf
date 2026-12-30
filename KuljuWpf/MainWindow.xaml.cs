@@ -35,6 +35,7 @@ namespace KuljuWpf
             uusiTyo.TyonNimi = TyonNimikentta.Text;
             uusiTyo.RekisteriNro = RekisteriKentta.Text;
             uusiTyo.Kuljettaja = KuljettajaKentta.Text;
+            uusiTyo.SaatuRaha = Metodi.LueDesimaali(VelotettuKentta.Text);
             uusiTyo.Arvioitu = arvioitu;
             uusiTyo.Toteutunut = toteutunut;
             uusiTyo.Kilometrit = Metodi.LueDesimaali(AjetutKilometritKentta.Text);
@@ -45,7 +46,7 @@ namespace KuljuWpf
             tyot.Add(uusiTyo);
             Tyolista.Items.Add(uusiTyo.TyonNimi);
 
-            TulosTeksti.Text = "Työ lisätty";
+            TulosTeksti.Text = "";
         }
            
         
@@ -67,6 +68,25 @@ namespace KuljuWpf
         {
             Kalenteripaneeli.Visibility = Visibility.Visible;
             Tyopaneeli.Visibility = Visibility.Hidden;
+        }
+
+        private void KalenteriTyoValitsin(object sender, SelectionChangedEventArgs e)
+        {
+            KalenteriSivu.Items.Clear();
+            DateTime? valittuPaiva = Isokalenteri.SelectedDate;
+            foreach(ValmisTyo kaleTyo in tyot)
+            {
+                if(kaleTyo.Paivamaara == valittuPaiva && kaleTyo.OnkoKalenterissa == true)
+                {
+                    KalenteriSivu.Items.Add(kaleTyo);
+                }
+            }
+        }
+
+        private void KalenteriSivu_MouseDoubleClick(object sender, MouseButtonEventArgs e)
+        {
+            ValmisTyo kalenteriValinta = KalenteriSivu.SelectedItem as ValmisTyo;
+            new Window2(kalenteriValinta).Show();
         }
     }
 }

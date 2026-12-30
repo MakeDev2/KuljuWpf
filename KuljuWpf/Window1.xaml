@@ -5,62 +5,78 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:KuljuWpf"
         mc:Ignorable="d"
-        Title="Window1" Height="450" Width="800">
-   
-    <StackPanel Margin="20">
+        Title="Työn tiedot" Height="450" Width="800" d:DesignHeight="900">
+    <ScrollViewer Background="#1E1E1E">
+        <StackPanel Margin="20" Background="#1E1E1E">
 
-        <TextBlock Text="Päivämäärä:" />
-        <DatePicker x:Name="PaivamaaraKentta2" />
+            <TextBlock Text="Päivämäärä:" Foreground="White"/>
+            <DatePicker x:Name="PaivamaaraKentta2" Background="#1E1E1E" Foreground="White">
+                <DatePicker.Resources>
+                <Style TargetType="DatePickerTextBox">
+                    <Setter Property="Background" Value="#1E1E1E" />
+                    <Setter Property="Foreground" Value="White"/>
+                </Style>
+                </DatePicker.Resources>
+            </DatePicker>
 
-        <TextBlock Text="Työn nimi:" />
-        <TextBox x:Name="TyoKentta2" IsReadOnly="True" />
+            <TextBlock Text="Työn nimi:" Foreground="White"/>
+            <TextBox x:Name="TyoKentta2" IsReadOnly="True" Background="#1E1E1E" Foreground="White" CaretBrush="White"/>
 
-        <TextBlock Text="Rekisterinro:" />
-        <TextBox x:Name="Rekisterikentta2" IsReadOnly="True" />
+            <TextBlock Text="Rekisteritunnus:" Foreground="White"/>
+            <TextBox x:Name="Rekisterikentta2" IsReadOnly="True" Background="#1E1E1E" Foreground="White" CaretBrush="White" />
 
-        <TextBlock Text="Kuljettaja:" />
-        <TextBox x:Name="Kuljettajakentta2" IsReadOnly="True" />
+            <TextBlock Text="Kuljettaja:" Foreground="White"/>
+            <TextBox x:Name="Kuljettajakentta2" IsReadOnly="True" Background="#1E1E1E" Foreground="White" CaretBrush="White" />
 
-        <TextBlock Text="Arvioitu aika (min):" />
-        <TextBox x:Name="ArvioituAikaKentta2" IsReadOnly="True" />
+            <TextBlock Text="Työstä veloitettu summa:" Foreground="White"/>
+            <TextBox x:Name="VelotettuKentta2" Background="#1E1E1E" Foreground="White" CaretBrush="White"/>
 
-        <TextBlock Text="Toteutuneet aika (min):" />
-        <TextBox x:Name="ToteutunutAikaKentta2" IsReadOnly="True"/>
+            <TextBlock Text="Arvioitu aika (min):" Foreground="White"/>
+            <TextBox x:Name="ArvioituAikaKentta2" IsReadOnly="True" Background="#1E1E1E" Foreground="White" CaretBrush="White"/>
 
-        <TextBlock Text="Ajetut kilometrit:" />
-        <TextBox x:Name="AjetutKilometritKentta2" IsReadOnly="True" />
+            <TextBlock Text="Toteutunut aika (min):" Foreground="White"/>
+            <TextBox x:Name="ToteutunutAikaKentta2" IsReadOnly="True" Background="#1E1E1E" Foreground="White" CaretBrush="White"/>
 
-        <TextBlock Text="Polttoaineen kulutus(L)" />
-        <TextBox x:Name="PolttoaineenKuluKentta2" IsReadOnly="True"/>
+            <TextBlock Text="Ajetut kilometrit:" Foreground="White"/>
+            <TextBox x:Name="AjetutKilometritKentta2" IsReadOnly="True" Background="#1E1E1E" Foreground="White" CaretBrush="White"/>
 
-        <TextBlock Text="Polttoaineen hinta:" />
-        <TextBox x:Name="PolttoaineHintaKentta2" IsReadOnly="True"/>
+            <TextBlock Text="Polttoaineen kulutus(L)" Foreground="White"/>
+            <TextBox x:Name="PolttoaineenKuluKentta2" IsReadOnly="True" Background="#1E1E1E" Foreground="White" CaretBrush="White"/>
 
-        <TextBlock Text="Muut kulut(€):" />
-        <TextBox x:Name="MuutKulutKentta2" IsReadOnly="True" />
+            <TextBlock Text="Polttoaineen hinta:" Foreground="White"/>
+            <TextBox x:Name="PolttoaineHintaKentta2" IsReadOnly="True" Background="#1E1E1E" Foreground="White" CaretBrush="White"/>
 
-        <TextBlock Text="Muistiinpanot:" />
-        <TextBox x:Name="MuistiinpanotKentta2" IsReadOnly="True" Height="100" TextWrapping="Wrap" AcceptsReturn="True" />
+            <TextBlock Text="Muut kulut(€):" Foreground="White"/>
+            <TextBox x:Name="MuutKulutKentta2" IsReadOnly="True" Background="#1E1E1E" Foreground="White" CaretBrush="White"/>
 
-        <Button Content="Muokkaa" Click="MuokkaaNappi_Click" Margin="0,40,0,0" />
+            <TextBlock Text="Muistiinpanot:" Foreground="White"/>
+            <TextBox x:Name="MuistiinpanotKentta2" IsReadOnly="True" Height="100" TextWrapping="Wrap" AcceptsReturn="True" 
+                     Background="#1E1E1E" Foreground="White" CaretBrush="White"/>
+            <StackPanel HorizontalAlignment="Left">
+                <Button Content="Muokkaa" Click="MuokkaaNappi_Click" Margin="0,5,0,0" Width="200" Height="40" Background="#2D2D30" Foreground="White"/>
 
-        <Button Content="Tallenna" Click="TallennaNappi_Click" Margin="0,10,0,0" />
-        
-
-
-
-
-
-
-
-
-
+                <Button Content="Tallenna" Click="TallennaNappi_Click" Margin="0,5,0,0" Width="200" Height="40" Background="#2D2D30" Foreground="White"/>
+            </StackPanel>
+            <StackPanel>
+                <Button Content="Siirrä kalenteriin" Click="SiirtoNappi_Click" Margin="0,-40,5,0" Width="200" Height="40" HorizontalAlignment="Right" Background="#2D2D30" Foreground="White"/>
+            </StackPanel>
 
 
-    </StackPanel>
-    
-    
-        
-    
-    
+
+
+
+
+
+
+
+
+
+
+        </StackPanel>
+    </ScrollViewer>
+
+
+
+
+
 </Window>

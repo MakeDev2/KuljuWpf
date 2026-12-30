@@ -23,6 +23,7 @@ namespace KuljuWpf
             PaivamaaraKentta2.IsEnabled = !lukittu;
             TyoKentta2.IsReadOnly = lukittu;
             Rekisterikentta2.IsReadOnly = lukittu;
+            VelotettuKentta2.IsReadOnly = lukittu;
             Kuljettajakentta2.IsReadOnly = lukittu;
             ArvioituAikaKentta2.IsReadOnly = lukittu;
             ToteutunutAikaKentta2.IsReadOnly = lukittu;
@@ -42,6 +43,7 @@ namespace KuljuWpf
             PaivamaaraKentta2.SelectedDate = tyo.Paivamaara;
             TyoKentta2.Text = tyo.TyonNimi;
             Rekisterikentta2.Text = tyo.RekisteriNro;
+            VelotettuKentta2.Text = $"{tyo.SaatuRaha}";
             Kuljettajakentta2.Text = tyo.Kuljettaja;
             ArvioituAikaKentta2.Text = $"{tyo.Arvioitu}";
             ToteutunutAikaKentta2.Text = $"{tyo.Toteutunut}";
@@ -65,6 +67,7 @@ namespace KuljuWpf
             muokattavaTyo.TyonNimi = TyoKentta2.Text;
             muokattavaTyo.RekisteriNro = Rekisterikentta2.Text;
             muokattavaTyo.Kuljettaja = Kuljettajakentta2.Text;
+            muokattavaTyo.SaatuRaha = Metodi.LueDesimaali(VelotettuKentta2.Text);
             if(int.TryParse(ArvioituAikaKentta2.Text, out int uusiArvioitu))
             {
                 muokattavaTyo.Arvioitu = uusiArvioitu;
@@ -83,6 +86,18 @@ namespace KuljuWpf
                 MuokkausLukitus(true);
             }
 
+        }
+
+        private void SiirtoNappi_Click(object sender, RoutedEventArgs e)
+        {
+            if(muokattavaTyo.Toteutunut == null)
+            {
+                MessageBox.Show("Merkkaa toteutunut aika jatkaaksesi");
+            }
+            else
+            {
+                muokattavaTyo.OnkoKalenterissa = true;
+            }
         }
     }
 }
