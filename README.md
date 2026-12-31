@@ -11,29 +11,26 @@ Huom: kuvakaappaukset on otettu koneella, jonka alueasetukset ovat englanniksi, 
 
 
 
-## Työt: uuden työn kirjaus ja työlista, josta valitaan muokattava työ.
 
+## Työt: uuden työn kirjaus ja työlista, josta valitaan muokattava työ.
 ![Työt](docs/tyot.png)
 
 
 
 
 ## Työn siirto: tietojen täydennys, muokkaus ja valmiiksi tulleen työn siirto kalenteriin.
-
 ![Työn siirto](docs/tyon-siirto.png)
 
 
 
 
 ## Kalenteri: näyttää valitun päivämäärän valmiit työt.
-
 ![Kalenteri](docs/kalenteri.png)
 
 
 
 
 ## Työn yhteenveto: työn tiedot ja kannattavuuslaskelmat.
-
 ![Työn yhteenveto](docs/tyon-yhteenveto.png)
 
 
