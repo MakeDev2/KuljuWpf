@@ -9,9 +9,13 @@ Tila: kehityksessä. Työn kirjaus, muokkaus, kalenteri ja laskelmat toimivat. T
 Huom: kuvakaappaukset on otettu koneella, jonka alueasetukset ovat englanniksi, joten päivämäärät ja desimaalit näkyvät amerikkalaisessa muodossa (12/30/2026 ja 2.16). Suomeksi asetetulla koneella ne näkyvät suomalaisessa muodossa.
 
 
+
+
 ## Työt: uuden työn kirjaus ja työlista, josta valitaan muokattava työ.
 
 ![Työt](docs/tyot.png)
+
+
 
 
 ## Työn siirto: tietojen täydennys, muokkaus ja valmiiksi tulleen työn siirto kalenteriin.
@@ -19,9 +23,13 @@ Huom: kuvakaappaukset on otettu koneella, jonka alueasetukset ovat englanniksi, 
 ![Työn siirto](docs/tyon-siirto.png)
 
 
+
+
 ## Kalenteri: näyttää valitun päivämäärän valmiit työt.
 
 ![Kalenteri](docs/kalenteri.png)
+
+
 
 
 ## Työn yhteenveto: työn tiedot ja kannattavuuslaskelmat.
