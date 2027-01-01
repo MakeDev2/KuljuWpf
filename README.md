@@ -68,7 +68,7 @@ Visual Studio
 ## Rakenne
 
 ValmisTyo.cs: työn tiedot ja laskumetodit (polttoainekulut, kulut yhteensä ja voitto)
-Pilkkupiste.cs: syötteiden muunnos luvuiksi (pilkku ja piste)
+Metodit.cs: syötteiden muunnos luvuiksi (pilkku ja piste)
 MainWindow: Työt- ja Kalenteri-sivut
 Window1: työn tiedot ja muokkaus
 Window2: työn yhteenveto ja laskelmat
